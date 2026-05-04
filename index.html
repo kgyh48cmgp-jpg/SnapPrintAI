@@ -1,0 +1,170 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SnapPrint AI</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial,sans-serif}
+body{background:#0b1020;color:#fff;line-height:1.6}
+header{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 8%;background:#111827;position:sticky;top:0;z-index:100;
+}
+nav a{color:#fff;text-decoration:none;margin-left:24px;font-weight:500}
+.hero{
+  padding:100px 8%;text-align:center;
+  background:linear-gradient(135deg,#2563eb,#7c3aed);
+}
+.hero h1{font-size:3.2rem;max-width:900px;margin:auto}
+.hero p{font-size:1.2rem;max-width:700px;margin:20px auto}
+.btn{
+  display:inline-block;background:#fff;color:#111827;
+  padding:14px 28px;border-radius:10px;text-decoration:none;
+  font-weight:700;margin-top:20px;
+}
+section{padding:80px 8%}
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+.card{
+  background:#1e293b;padding:30px;border-radius:16px;
+}
+.pricing .card{border:2px solid transparent}
+.pricing .featured{border-color:#7c3aed;transform:scale(1.05)}
+.price{font-size:2rem;font-weight:bold;margin:15px 0}
+.testimonial{
+  background:#111827;padding:25px;border-left:4px solid #7c3aed;
+  border-radius:10px;margin-bottom:20px;
+}
+form{
+  display:flex;flex-direction:column;gap:15px;max-width:600px;margin:auto;
+}
+input,textarea{
+  padding:15px;border:none;border-radius:10px;font-size:1rem;
+}
+button{
+  background:#7c3aed;color:white;padding:15px;border:none;
+  border-radius:10px;font-size:1rem;cursor:pointer;
+}
+footer{
+  text-align:center;padding:30px;background:#111827;color:#94a3b8;
+}
+@media(max-width:768px){
+  .hero h1{font-size:2.3rem}
+  nav{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2>SnapPrint AI</h2>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#how">How It Works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Bring Copy & Paste Into The Physical World</h1>
+  <p>
+    SnapPrint AI lets you transfer notes, diagrams, and visuals directly onto physical surfaces—
+    no more manual redrawing or retyping.
+  </p>
+  <a href="#pricing" class="btn">View Pricing</a>
+</section>
+
+<section id="features">
+  <h2 style="margin-bottom:30px;">Features</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>📷 Smart Capture</h3>
+      <p>Scan textbook notes, whiteboards, and diagrams instantly.</p>
+    </div>
+    <div class="card">
+      <h3>🖨 Precision Print</h3>
+      <p>Paste onto posters, notebooks, paper, and physical templates.</p>
+    </div>
+    <div class="card">
+      <h3>🤖 AI Cleanup</h3>
+      <p>Automatically enhances scanned content for clarity and formatting.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <h2 style="margin-bottom:30px;">How It Works</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>1. Scan</h3>
+      <p>Take a picture of any note, diagram, or content.</p>
+    </div>
+    <div class="card">
+      <h3>2. Process</h3>
+      <p>AI cleans and formats the image for transfer.</p>
+    </div>
+    <div class="card">
+      <h3>3. Print</h3>
+      <p>Output directly to physical media with perfect placement.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="pricing">
+  <h2 style="margin-bottom:30px;">Pricing</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Starter</h3>
+      <div class="price">$9/mo</div>
+      <p>50 transfers/month</p>
+      <p>Email support</p>
+    </div>
+    <div class="card featured">
+      <h3>Pro</h3>
+      <div class="price">$29/mo</div>
+      <p>Unlimited transfers</p>
+      <p>Priority AI processing</p>
+      <p>Team collaboration</p>
+    </div>
+    <div class="card">
+      <h3>Enterprise</h3>
+      <div class="price">Custom</div>
+      <p>Custom integrations</p>
+      <p>Dedicated support</p>
+      <p>Bulk licensing</p>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2 style="margin-bottom:30px;">What Users Say</h2>
+  <div class="testimonial">
+    “SnapPrint AI saved me hours making classroom posters.” — Sarah T.
+  </div>
+  <div class="testimonial">
+    “Feels like copy/paste in real life. Wild product.” — Alex R.
+  </div>
+</section>
+
+<section id="contact">
+  <h2 style="text-align:center;margin-bottom:30px;">Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 SnapPrint AI — All Rights Reserved
+</footer>
+
+</body>
+</html>
+```
